@@ -62,7 +62,7 @@ Las repeticiones con otras semillas terminan en `_s43` y `_s44`. Comparación pr
 
 ## Pesos
 
-Los pesos (`*.weights.h5`) no están en el repositorio por tamaño: [PEGAR ENLACE DE DRIVE A LA CARPETA modelos/].
+Los pesos (`*.weights.h5`) no están en el repositorio por tamaño: https://drive.google.com/drive/folders/1njkA3UAVcpnO6GAHFXXl_lqOeJOVMbj0?usp=sharing
 
 ## Resultados en prueba (conjunto de 1.885 imágenes)
 
@@ -75,5 +75,5 @@ Una sola partición, pocas semillas, sin identificadores de planta o finca, sin 
 ## Integrantes
 
 - Samuel Failach (datos, EDA, protocolo y E0)
-- Juan David [PEGAR APELLIDO] (E1 y E3)
+- Juan David Andrade Llanos (E1 y E3)
 - Obando Gomez (E2, experimento extra, errores, Grad-CAM, consolidación, repositorio e informe)
