@@ -1,0 +1,8 @@
+tensorflow
+tensorflow-datasets
+importlib_resources
+scikit-learn
+matplotlib
+pandas
+numpy
+tabulate
